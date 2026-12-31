@@ -7,8 +7,8 @@ Built from [msm-Metroid-kernel](https://github.com/Vints-Does-Metroid/msm-Metroi
 | Branch | Commit |
 | --- | --- |
 | `kernel` | `e7bfa0cef142` |
-| `soc` | `a496cf5a12fb` |
+| `soc` | `53cc6ec50b0e` |
 | `modules` | `269dbae1f1d3` |
-| `devicetree` | `b5f17ba73dd9` |
+| `devicetree` | `c3ca38d245e5` |
 
-Built with clang 23.1.7. Not booted on a phone yet.
+Built with clang 23.1.7 and Rust 1.82.0. Not booted on a phone yet.
